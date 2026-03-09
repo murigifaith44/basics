@@ -1,0 +1,106 @@
+body{
+    background-color: #f0f8ff;
+    font-family: Verdana;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+    font-size: 18px;
+}
+
+img{
+        width: 100%;
+        height: auto;
+        border-radius: 32px;
+        float: left;
+        margin-bottom: 1rem;
+        margin-right: 10px;
+    }
+  .intro-paragraph{
+    font-family: 'Segoe UI', 'Courier New', Courier, monospace, system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    color: blueviolet;
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+  header {
+    background-color: #007bff; 
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+}
+
+.controls button {
+    background-color: #28a745; 
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.controls button:hover {
+    background-color: #1e7e34;
+}
+
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+.page {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+}
+
+.hidden-page {
+    display: none !important;
+}
+
+input[type="text"], input[type="tel"], textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.payment-methods button {
+    padding: 12px 20px;
+    margin: 10px;
+    background-color: #ffc107; 
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.payment-methods button:first-child {
+    background-color: #28a745; 
+    color: white;
+}
+
+
+.delivery-card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.delivery-card:hover {
+    background-color: #f0f0f0;
+}
+.details {
+    color: #666;
+    font-size: 0.9em;
+}
